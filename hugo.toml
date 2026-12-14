@@ -1,0 +1,8 @@
+baseURL = 'https://blog.malloc.es/'
+locale = 'en-us'
+title = 'malloc.es'
+theme = 'PaperMod'
+timeZone = 'Europe/Madrid'
+[params]
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
